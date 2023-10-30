@@ -1,6 +1,3 @@
-# 📓 Notes
-
-
 ## :book: Game Rules
 
 - A player scores by throwing the darts at the board
