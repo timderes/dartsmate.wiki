@@ -1,4 +1,4 @@
-## :book: Game Rules
+## Game Rules
 
 - A player scores by throwing the darts at the board
 - Three darts per turn
@@ -6,7 +6,7 @@
 - Darts that bounce or fall out cannot be thrown again and do not count
 - Darts around the outer rim also do not count
 
-### :dart: Scoring
+### Scoring
 
 - Maximum score 180
 - _Bull_ is worth 50 points
@@ -15,14 +15,14 @@
   - Doubled when hitting the _outer rim_
   - 3x when hitting the _inner rim_
 
-### :trophy: Winning
+### Winning
 
 - To win a player must reach zero by hitting a _double_ or a _bull_
   - Score down from the 501 starting point = winning the _leg_
   - First to win three _legs_ wins the _set_
   - If a player scores more than their remaining points total their throw ends and is scored zero (for example 16 remaining and accidentally hit a 20 with a dart)
 
-## :bulb: Ideas
+## Ideas
 
 - Practice Mode (This mode does not affect the statistics)
 - Single player mode
