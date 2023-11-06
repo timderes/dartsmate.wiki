@@ -5,6 +5,7 @@
 - [ ] Update Project Dependencies
 - [ ] Add logic to finish a match with fewer than 3 darts when the remaining player's score is less than 180.
 - [ ] Match Replay
+- [ ] Save and load match settings as preset
 
 ## Version 0.2
 - [ ] Tournament Mode:
