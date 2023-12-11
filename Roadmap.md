@@ -2,7 +2,7 @@
 - [x] Release v0.1.0 Update. See :link:[PR #46](https://github.com/derechtenap/dartmate/pull/46)
 
 ## Version 0.1.x
-- [ ] Update Project Dependencies
+- [x] Update Project Dependencies
 - [ ] Add logic to finish a match with fewer than 3 darts when the remaining player's score is less than 180.
 - [ ] Match Replay
 - [ ] Save and load match settings as preset
