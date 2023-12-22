@@ -32,3 +32,6 @@
 - [ ] Training Modes:
   - [ ] Implement training modes such as "Around the Clock" and others
   - [ ] Provide a practice environment with score tracking and performance analysis
+- [ ] Show best score to finish if score is less then 180
+- [ ] Training vs Bots:
+  - [ ] Set Bot Avg
