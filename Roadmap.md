@@ -35,3 +35,4 @@
 - [ ] Training vs Bots:
   - [ ] Set Bot Avg
 - [ ] Match Replay
+- [ ] Multi language support
