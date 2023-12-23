@@ -3,7 +3,9 @@
 
 ## Version 0.1.1
 - [x] Update Project Dependencies See :link:[PR #49](https://github.com/derechtenap/dartmate/pull/49)
-- [ ] Ship updates to the client via `electron-updater`
+- [x] Ship updates to the client via `electron-updater` See :link:[PR#52](https://github.com/derechtenap/dartmate/pull/52)
+
+## Version 0.1.2
 - [ ] Add logic to finish a match with fewer than 3 darts when the remaining player's score is less than 180.
 
 ## Version 0.2
